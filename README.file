@@ -1,0 +1,18 @@
+# Traffic Light Controller using Verilog HDL
+
+## Project Description
+This project implements a basic traffic light controller using Verilog HDL. It uses a Finite State Machine (FSM) to control three traffic lights: Red, Green, and Yellow.
+
+## Features
+- Three traffic light states.
+- Automatic state transitions.
+- Clock-based operation.
+- Reset functionality.
+
+## Tools Used
+- Verilog HDL
+- EDA Playground / ModelSim
+- Git and GitHub
+
+## Simulation
+The design was tested using a Verilog testbench. The simulation output shows the correct sequence of traffic light operations.
